@@ -17,4 +17,4 @@ The web console is accessible through the following link:
 
 To log in to the web interface, enter your login details.
 
-<img src="./media/media_ce40e37ac8e7d2e8.png" width="353" height="352" /> 
+<img src="https://github.com/buildvoc/EGNSS4ALLBO/blob/main/media/media_ce40e37ac8e7d2e8.png" width="353" height="352" />  
